@@ -1,0 +1,10 @@
+{
+  "templates": {
+    "declaration_generator": "blob-10",
+    "build_template": "1.0.0"
+  },
+  "components": {
+    "http-outcalls": "v1.1.1"
+  },
+  "aiCoreVersion": "0.4.14"
+}

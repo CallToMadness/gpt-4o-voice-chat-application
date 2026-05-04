@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that manages API key, language, and voice selection state, coordinating the voice interface, settings dialog, and overall layout with theme provider and toast notifications.",
+  "frontend/src/components/Header.tsx": "Application header with branding and settings button for accessing API key configuration.",
+  "frontend/src/components/VoiceInterface.tsx": "Core voice interaction component that establishes WebRTC connection with OpenAI GPT-4o Realtime API, creates the \"oai-events\" data channel immediately after peer connection initialization, implements a message queue system to ensure all session updates are sent only after the data channel's onopen event fires, tracks model speaking state via response.done events to queue language/voice changes until the current utterance completes, sends session.update followed by response.create and session.describe messages in order for smooth conversational transitions, and includes a visible \"Update\" button that is disabled until the data channel is confirmed open to prevent \"datachannel not ready\" errors.",
+  "frontend/src/components/SettingsDialog.tsx": "Modal dialog for securely entering and managing the OpenAI API key with visibility toggle, clear privacy messaging, and an API key test utility that verifies the key by making a GET request to https://api.openai.com/v1/models to confirm validity and Realtime API access.",
+  "frontend/src/components/CompatibilityWarning.tsx": "Browser compatibility checker that displays warnings if required APIs (WebRTC, MediaRecorder, getUserMedia, AudioContext) or HTTPS are not available.",
+  "frontend/src/components/Footer.tsx": "Application footer with attribution and link to caffeine.ai.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring a purple-blue gradient theme optimized for dark mode voice interaction interface.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens and design system settings."
+}
